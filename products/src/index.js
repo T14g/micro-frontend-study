@@ -9,4 +9,4 @@ export const generateProducts = (count) => {
     return products;
 };
 
-document.querySelector('#products').innerHTML = generateProducts(10);
+document.querySelector('#app-products').innerHTML = generateProducts(10);
